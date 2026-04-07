@@ -17,7 +17,6 @@
 
 - [Overview](#-overview)
 - [Features](#-features)
-- [Demo](#-demo)
 - [Project Structure](#-project-structure)
 - [Dataset](#-dataset)
 - [Feature Engineering](#-feature-engineering)
