@@ -155,7 +155,7 @@ Raw CSV → Clean columns → Encode categoricals → Fill missing values
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/alokrana01/loan-ai-system
+git clone https://github.com/AlokRana01/Loan-AI-System.git
 cd loan-ai-system
 ```
 
